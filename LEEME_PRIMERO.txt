@@ -1,0 +1,161 @@
+========================================
+EXTRACTOR DE AERONAVES ANAC
+Conversión automática de PDF a Excel
+========================================
+
+📁 UBICACIÓN: C:\tmp\pdf-excel
+
+========================================
+🚀 INICIO RÁPIDO (Para Desarrollador)
+========================================
+
+1. INSTALAR DEPENDENCIAS
+   ----------------------
+   Abrir PowerShell en esta carpeta y ejecutar:
+   
+   pip install -r requirements.txt
+
+2. PROBAR LA APLICACIÓN
+   ----------------------
+   python interfaz_gui.py
+   
+   O para prueba rápida:
+   python test_extractor.py
+
+3. CONSTRUIR EJECUTABLE
+   ----------------------
+   construir_ejecutable.bat
+   
+   (Genera: dist\ExtractorAeronaves.exe)
+
+4. PREPARAR PAQUETE PARA CLIENTE
+   --------------------------------
+   preparar_paquete.bat
+   
+   (Crea carpeta: PAQUETE_CLIENTE\)
+
+========================================
+📦 ESTRUCTURA DEL PROYECTO
+========================================
+
+CÓDIGO FUENTE:
+  ✓ extractor_aeronaves.py  - Motor de extracción de PDF
+  ✓ interfaz_gui.py          - Interfaz gráfica (tkinter)
+  ✓ test_extractor.py        - Script de pruebas
+
+CONFIGURACIÓN:
+  ✓ requirements.txt         - Dependencias Python
+  ✓ extractor.spec           - Configuración PyInstaller
+  ✓ construir_ejecutable.bat - Build script
+  ✓ preparar_paquete.bat     - Empaquetado para cliente
+
+DOCUMENTACIÓN:
+  ✓ README.md                - Descripción del proyecto
+  ✓ MANUAL_USUARIO.md        - Manual completo para usuarios
+  ✓ GUIA_CONSTRUCCION.md     - Guía para desarrolladores
+  ✓ INSTRUCCIONES_RAPIDAS.txt - Guía rápida de uso
+
+========================================
+📊 CARACTERÍSTICAS
+========================================
+
+✅ Extrae 10 campos por aeronave:
+   - MATRÍCULA (LV-XXX)
+   - MARCA
+   - MODELO
+   - FECHA DE MATRICULACIÓN
+   - NRO DE SERIE
+   - TITULAR REGISTRAL
+   - DOMICILIO
+   - CUIT
+   - EMAIL
+   - TELÉFONO
+
+✅ Procesa archivos grandes (1000+ páginas)
+✅ Interfaz gráfica en español
+✅ Barra de progreso visual
+✅ Genera Excel con formato profesional
+✅ No requiere Python instalado (versión .exe)
+
+========================================
+🔧 TECNOLOGÍAS
+========================================
+
+- Python 3.8+
+- PyMuPDF (fitz) - Extracción de PDF
+- openpyxl - Generación de Excel
+- tkinter - Interfaz gráfica
+- PyInstaller - Empaquetado .exe
+
+========================================
+📝 NOTAS IMPORTANTES
+========================================
+
+⚠️ CAPACIDAD:
+   - Puede procesar archivos de 1256+ páginas
+   - Tiempo estimado: 1-2 min por 100 páginas
+   - Múltiples registros por página (3-4)
+
+⚠️ REQUISITOS DEL PDF:
+   - Formato estándar del ANAC
+   - Texto seleccionable (no imágenes escaneadas)
+   - Sin protección de contraseña
+
+⚠️ EJECUTABLE:
+   - Tamaño aproximado: 30-50 MB
+   - Solo Windows (7/8/10/11)
+   - No requiere instalación
+
+========================================
+📞 PARA EL CLIENTE
+========================================
+
+ARCHIVOS A ENTREGAR:
+  1. ExtractorAeronaves.exe (en carpeta dist\)
+  2. MANUAL_USUARIO.md
+  3. INSTRUCCIONES_RAPIDAS.txt
+  4. README.md
+
+USO PARA EL CLIENTE:
+  1. Ejecutar ExtractorAeronaves.exe
+  2. Seleccionar PDF del ANAC
+  3. Elegir ubicación del Excel
+  4. Clic en "PROCESAR ARCHIVO"
+  5. Esperar y abrir Excel generado
+
+========================================
+✅ VERIFICACIÓN
+========================================
+
+Antes de entregar al cliente:
+  □ Ejecutable funciona sin errores
+  □ Probado con PDF de ejemplo
+  □ Excel generado tiene formato correcto
+  □ Todos los documentos incluidos
+  □ Paquete comprimido y verificado
+
+========================================
+🔄 ACTUALIZACIÓN
+========================================
+
+Para actualizar:
+  1. Modificar código fuente
+  2. Ejecutar construir_ejecutable.bat
+  3. Ejecutar preparar_paquete.bat
+  4. Entregar nuevo paquete al cliente
+
+========================================
+📧 SOPORTE
+========================================
+
+Documentación completa en:
+  - MANUAL_USUARIO.md (para usuarios)
+  - GUIA_CONSTRUCCION.md (para desarrolladores)
+  - README.md (información general)
+
+========================================
+
+© 2025 - Versión 1.0
+Desarrollado para: Procesamiento de listados ANAC Argentina
+
+========================================

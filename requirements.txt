@@ -1,0 +1,13 @@
+# PDF Processing
+PyMuPDF==1.23.8
+
+# Excel Generation
+openpyxl==3.1.2
+
+# GUI (Tkinter comes with Python)
+# tkinter is included in standard Python distribution
+
+# Development Dependencies (optional)
+# pytest>=7.4.0  # For running tests
+# black>=23.0.0  # Code formatting
+# flake8>=6.0.0  # Linting

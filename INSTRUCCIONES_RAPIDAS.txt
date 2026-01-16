@@ -1,0 +1,64 @@
+# INSTRUCCIONES RÁPIDAS - Extractor de Aeronaves
+
+## 🚀 Guía de Uso en 5 Pasos
+
+### 1️⃣ Abrir la Aplicación
+Haga doble clic en `ExtractorAeronaves.exe`
+
+### 2️⃣ Seleccionar el PDF
+- Clic en botón **"Seleccionar PDF"**
+- Buscar su archivo PDF del ANAC
+- Clic en "Abrir"
+
+### 3️⃣ Definir Archivo Excel
+- Clic en botón **"Guardar como"**
+- Elegir carpeta y nombre para el Excel
+- Clic en "Guardar"
+
+### 4️⃣ Procesar
+- Clic en botón **"PROCESAR ARCHIVO"**
+- Esperar a que termine (puede tomar varios minutos)
+
+### 5️⃣ Abrir el Excel
+Una vez completado, abrir el archivo Excel generado y verificar los datos.
+
+---
+
+## ⚠️ Importante
+
+- **NO cierre** la aplicación mientras procesa
+- Para archivos grandes (>500 páginas) puede tomar **10-25 minutos**
+- Asegúrese de tener **suficiente espacio en disco**
+- El PDF debe ser del formato oficial del **ANAC**
+
+---
+
+## 📊 Datos Extraídos
+
+- Matrícula (LV-XXX)
+- Marca y Modelo
+- Fecha de Matriculación
+- Número de Serie
+- Titular Registral
+- Domicilio
+- CUIT
+- Email
+- Teléfono
+
+---
+
+## ❓ ¿Problemas?
+
+1. **No se ejecuta**: Clic derecho > Propiedades > Desbloquear
+2. **Error al procesar**: Verificar que el PDF sea del ANAC y no esté protegido
+3. **Falta información**: Algunos campos pueden estar vacíos si no están en el PDF original
+
+---
+
+## 📞 Soporte
+
+Para más detalles, consultar el archivo **MANUAL_USUARIO.md**
+
+---
+
+**Versión 1.0** | Compatible con Windows 7/8/10/11
